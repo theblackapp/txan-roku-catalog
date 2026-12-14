@@ -3,6 +3,16 @@
   "updated": "2026-11-09",
   "insideTexas": [
     {
+      "title": "Cadot Restaurant Holiday Cooking Special",
+      "txanHidden": false,
+      "txanTargets": "both",
+      "program": "Inside Texas",
+      "category": "Cooking",
+      "description": "Jean Marie Cadot Interview and Cooking Exhibit",
+      "videoUrl": "https://videotourl.com/pro/videos/1797227244476-fb9f8ab6-5a40-443e-9ef6-62ab92a640ac.mp4",
+      "thumbnailUrl": "https://cdn.phototourl.com/anon/2026-12-14-9d267de0-02ab-45dd-97b3-e23b925c031c.jpg",
+      "featured": false
+    },
       "title": "GRAND OPENING: TRIBAL",
       "txanHidden": false,
       "txanTargets": "both",
