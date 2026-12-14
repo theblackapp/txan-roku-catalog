@@ -377,8 +377,26 @@
     "UIL Games & State Championships": [
       {
         "title": "UIL State Football Championships",
-        "date": "December 16–19",
-        "details": "2026–27 State Football Championships Coverage",
+        "date": "December 16",
+        "details": "Day 1: 2026 State Football Championships Coverage",
+        "image": "pkg:/images/optimized/sports/uil-basic.jpg"
+      },
+      {
+        "title": "UIL State Football Championships",
+        "date": "December 17",
+        "details": "Day 2: 2026 State Football Championships Coverage",
+        "image": "pkg:/images/optimized/sports/uil-basic.jpg"
+      },
+      {
+        "title": "UIL State Football Championships",
+        "date": "December 18",
+        "details": "Day 3: 2026 State Football Championships Coverage",
+        "image": "pkg:/images/optimized/sports/uil-basic.jpg"
+      },
+      {
+        "title": "UIL State Football Championships",
+        "date": "December 19",
+        "details": "Day 4: 2026 State Football Championships Coverage",
         "image": "pkg:/images/optimized/sports/uil-basic.jpg"
       },
       {
