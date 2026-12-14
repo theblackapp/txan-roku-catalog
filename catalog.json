@@ -789,14 +789,6 @@
         "txanTargets": "both"
       },
       {
-        "title": "SMU vs Coppin State",
-        "date": "December 18, 2026",
-        "details": "SMU vs Coppin State | 6:30PM",
-        "image": "https://raw.githubusercontent.com/theblackapp/txan-roku-catalog/582f689510dc1f76740b845e164f432662e48ec7/image/smu-vs-csu.png",
-        "txanHidden": false,
-        "txanTargets": "both"
-      },
-      {
         "title": "SMU vs UTSA",
         "date": "December 20, 2026",
         "details": "SMU vs UTSA | 3:00PM",
