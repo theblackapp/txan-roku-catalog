@@ -521,6 +521,14 @@
     "Team USA": [],
     "College Football Post Season": [
       {
+        "title": "CFP Quarterfinals Cotton Bowl",
+        "date": "January 1, 2027",
+        "details": "#6 Tennessee/#11 Iowa vs #4 Notre Dame | AT&T Stadium | 11:00 AM",
+        "image": "https://cdn.phototourl.com/anon/2027-01-01-c172c9c5-75a8-40de-bf6b-61294f80ae69.jpg",
+        "txanHidden": false,
+        "txanTargets": "both"
+      },
+      {
         "title": "Frisco Bowl",
         "date": "December 23, 2026",
         "details": "#25 New Mexico vs Liberty | The Star, Frisco, Texas | 8:00 PM",
@@ -555,14 +563,6 @@
         "details": "#2 Utah: 34 - #9 Texas Tech: 33",
         "image": "https://raw.githubusercontent.com/theblackapp/txan-roku-catalog/084600356d8c6f8a6f2c6070f2e6cba31a83054d/image/image0%20%2843%29.jpeg",
         "videoUrl": "https://videotourl.com/pro/videos/1796454642434-c6480210-ee3b-455d-a47a-11ec7329a033.mov"
-      },
-      {
-        "title": "CFP Quarterfinals Cotton Bowl",
-        "date": "January 1, 2027",
-        "details": "#6 Tennessee/#11 Iowa vs #4 Notre Dame | AT&T Stadium | 11:00 AM",
-        "image": "https://raw.githubusercontent.com/theblackapp/txan-roku-catalog/1821c5532aab54528b34c582976252b37a01851d/image/91stcottonbowl-notredam.png",
-        "txanHidden": false,
-        "txanTargets": "both"
       },
       {
         "title": "SERVPRO First Responder Bowl",
