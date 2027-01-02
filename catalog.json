@@ -521,6 +521,14 @@
     "Team USA": [],
     "College Football Post Season": [
       {
+        "title": "SERVPRO First Responder Bowl",
+        "date": "January 2, 2027",
+        "details": "Memphis vs Louisiana Tech | Dallas, Texas | 2;30 PM",
+        "image": "https://raw.githubusercontent.com/theblackapp/txan-roku-catalog/1821c5532aab54528b34c582976252b37a01851d/image/servpro-memphis-latech.png",
+        "txanHidden": false,
+        "txanTargets": "both"
+      },
+      {
         "title": "CFP Quarterfinals Cotton Bowl",
         "date": "January 1, 2027",
         "details": "#3 Notre Dame: 34 - #11 Iowa: 21",
@@ -564,14 +572,6 @@
         "details": "#2 Utah: 34 - #9 Texas Tech: 33",
         "image": "https://raw.githubusercontent.com/theblackapp/txan-roku-catalog/084600356d8c6f8a6f2c6070f2e6cba31a83054d/image/image0%20%2843%29.jpeg",
         "videoUrl": "https://videotourl.com/pro/videos/1796454642434-c6480210-ee3b-455d-a47a-11ec7329a033.mov"
-      },
-      {
-        "title": "SERVPRO First Responder Bowl",
-        "date": "January 2, 2027",
-        "details": "Memphis vs Louisiana Tech | Dallas, Texas | 2;30 PM",
-        "image": "https://raw.githubusercontent.com/theblackapp/txan-roku-catalog/1821c5532aab54528b34c582976252b37a01851d/image/servpro-memphis-latech.png",
-        "txanHidden": false,
-        "txanTargets": "both"
       }
     ],
     "NBA G-League": [
