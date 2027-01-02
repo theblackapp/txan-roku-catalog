@@ -328,14 +328,19 @@
   ],
   "sportsCategories": [
     {
-      "id": "uil",
-      "title": "UIL Games & State Championships",
-      "image": "https://raw.githubusercontent.com/theblackapp/txan-roku-catalog/1e7c50636e6146b08830149dcf60c913662a445b/image/uilcatpost.png"
-    },
-    {
       "id": "bowl-season",
       "title": "College Football Post Season",
       "image": "https://raw.githubusercontent.com/theblackapp/txan-roku-catalog/1e7c50636e6146b08830149dcf60c913662a445b/image/cfbcatpost.png"
+    },
+    {
+      "id": "texas-g-league",
+      "title": "NBA G-League",
+      "image": "https://raw.githubusercontent.com/theblackapp/txan-roku-catalog/e2e2d6f334250ce6ccd716bef6d125531b6681f8/image/glegcatpost.png"
+    },
+    {
+      "id": "dallas-pulse",
+      "title": "Major League Volleyball",
+      "image": "https://raw.githubusercontent.com/theblackapp/txan-roku-catalog/e2e2d6f334250ce6ccd716bef6d125531b6681f8/image/mlvcatpost.png"
     },
     {
       "id": "ncaa-mbb",
@@ -348,14 +353,9 @@
       "image": "https://raw.githubusercontent.com/theblackapp/txan-roku-catalog/e2e2d6f334250ce6ccd716bef6d125531b6681f8/image/ncaawomenscatpost.png"
     },
     {
-      "id": "texas-g-league",
-      "title": "NBA G-League",
-      "image": "https://raw.githubusercontent.com/theblackapp/txan-roku-catalog/e2e2d6f334250ce6ccd716bef6d125531b6681f8/image/glegcatpost.png"
-    },
-    {
-      "id": "dallas-pulse",
-      "title": "Major League Volleyball",
-      "image": "https://raw.githubusercontent.com/theblackapp/txan-roku-catalog/e2e2d6f334250ce6ccd716bef6d125531b6681f8/image/mlvcatpost.png"
+      "id": "uil",
+      "title": "UIL Games & State Championships",
+      "image": "https://raw.githubusercontent.com/theblackapp/txan-roku-catalog/1e7c50636e6146b08830149dcf60c913662a445b/image/uilcatpost.png"
     },
     {
       "id": "texas-wnba",
